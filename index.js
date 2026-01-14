@@ -4,7 +4,8 @@ import { config } /*desestructuracion*/ from "dotenv";
 // import './src/templates.js';
 // import './src/funciones.js';
 // import './src/desesctructuracion.js';
-import './src/promesas.js';
+// import './src/promesas.js';
+import './src/asyncAwait.js'
 
 config ();
 

@@ -41,3 +41,4 @@ const sumar4 = (a, b, callback) => {
 };
 
 sumar4(10, 20, (x, y) => x + y);
+
